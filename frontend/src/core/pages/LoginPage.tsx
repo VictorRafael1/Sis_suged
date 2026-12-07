@@ -191,6 +191,13 @@ export default function LoginPage() {
               <span className="text-blue-900 font-black text-base tracking-widest">BEM-VINDO AO FUTURO</span>
             </div>
           </div>
+
+          {/* Acesso público da demonstração (usuário somente de consulta) */}
+          <p className="z-10 mt-3 rounded-md bg-white/85 px-3 py-1.5 text-center text-[11px] leading-snug text-gray-600 shadow-sm">
+            Acesso de demonstração (somente consulta):{' '}
+            <span className="font-semibold text-gray-800 select-all">consulta@teste.com</span> · senha:{' '}
+            <span className="font-semibold text-gray-800 select-all">1234567</span>
+          </p>
         </div>
       </div>
 
