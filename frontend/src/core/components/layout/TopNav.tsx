@@ -39,13 +39,10 @@ export default function TopNav() {
         <div className="max-w-screen-2xl mx-auto px-6 h-14 flex items-center gap-4">
           {/* Logo e nome: levam para a página inicial */}
           <Link to="/" className="flex items-center gap-3 shrink-0">
-            <span className="w-10 h-10 rounded-lg bg-white p-1 flex items-center justify-center shrink-0">
-              <img src="/logo-demo.svg" alt="Logotipo genérico da demonstração" className="w-full h-full object-contain" />
+            <span className="h-10 rounded-lg bg-white px-2.5 flex items-center justify-center shrink-0">
+              <img src="/logo-suged.png" alt="SUGED - versão de demonstração" className="h-full w-auto object-contain" />
             </span>
-            <div className="leading-tight">
-              <p className="font-heading text-base font-extrabold tracking-wide">SUGED</p>
-              <p className="text-[11px] text-blue-100/60">Demonstração</p>
-            </div>
+            <span className="text-[11px] font-semibold uppercase tracking-wider text-amber-300">Demonstração</span>
           </Link>
 
           {/* Um link para cada módulo */}

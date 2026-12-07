@@ -1,6 +1,6 @@
 // TELA DE LOGIN: pede e-mail e senha, confere no servidor e, se estiver certo, entra no sistema.
 // Quase tudo aqui embaixo (ícones, cores, imagens) é só visual; a lógica está nas primeiras linhas.
-// Imagens usadas ficam na pasta frontend/public (logo-demo.svg...).
+// Imagens usadas ficam na pasta frontend/public (logo-suged.png...).
 //
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
@@ -116,15 +116,13 @@ export default function LoginPage() {
             </svg>
           </div>
 
-          <img src="/logo-demo.svg" alt="" aria-hidden="true" className="w-20 object-contain mb-3 z-10" />
-
           {/* Login Card */}
           <div className="bg-white rounded-3xl shadow-2xl w-full max-w-sm p-8 z-10">
 
             {/* Logo */}
             <div className="flex items-center justify-center mb-2">
               <div className="text-center">
-                <div className="text-3xl font-black text-blue-900 leading-none tracking-wide">SUGED</div>
+                <img src="/logo-suged.png" alt="SUGED - versão de demonstração" className="h-20 mx-auto object-contain" />
                 <div className="text-xs text-gray-500 leading-tight mt-2">PORTAL DE MONITORAMENTO — VERSÃO DE DEMONSTRAÇÃO</div>
               </div>
             </div>

@@ -133,13 +133,10 @@ export default function PainelPage() {
     <div className="fixed inset-0 z-50 bg-gray-50 flex flex-col">
       <header className="bg-blue-900 text-white shrink-0">
         <div className="px-6 h-16 flex items-center gap-6">
-          <span className="w-10 h-10 rounded-lg bg-white p-1 flex items-center justify-center shrink-0">
-            <img src="/logo-demo.svg" alt="Logotipo genérico da demonstração" className="w-full h-full object-contain" />
+          <span className="h-11 rounded-lg bg-white px-3 flex items-center justify-center shrink-0">
+            <img src="/logo-suged.png" alt="SUGED - versão de demonstração" className="h-full w-auto object-contain" />
           </span>
-          <div className="leading-tight">
-            <p className="font-heading text-lg font-extrabold tracking-wide">SUGED</p>
-            <p className="text-xs text-blue-100/60">Demonstração · Painel</p>
-          </div>
+          <p className="text-sm text-amber-300">Demonstração · Painel</p>
 
           <h1 className="flex-1 text-center font-heading text-2xl font-bold truncate">{slide.label}</h1>
 
