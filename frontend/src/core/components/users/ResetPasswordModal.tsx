@@ -1,6 +1,6 @@
 // CONTEÚDO DA JANELA "REDEFINIR SENHA" (usada na tela de Usuários).
 // Duas opções: o administrador digita uma senha (manual) ou o sistema gera uma aleatória
-// (nesse caso o usuário será obrigado a trocar no primeiro acesso).
+// (nesta demonstração, a troca no primeiro acesso não é obrigatória).
 //
 import { useState } from 'react';
 import { UserRecord } from '../../types';

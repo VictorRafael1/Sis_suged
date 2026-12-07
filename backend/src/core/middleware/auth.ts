@@ -36,7 +36,6 @@ export interface AuthRequest extends Request {
 }
 
 // Endereço da troca de senha: é a única rota liberada para quem ainda precisa trocar a senha.
-const CHANGE_PASSWORD_PATH = '/api/auth/change-password';
 
 // Porteiro principal: exige o cabeçalho "Authorization: Bearer <token>".
 export function authMiddleware(req: AuthRequest, res: Response, next: NextFunction): void {
@@ -53,14 +52,7 @@ export function authMiddleware(req: AuthRequest, res: Response, next: NextFuncti
       userId: string;
       role: string;
       permissions: UserPermissions;
-      mustChangePassword?: boolean;
     };
-
-    // Se a senha é provisória, bloqueia tudo até a pessoa trocá-la.
-    if (decoded.mustChangePassword && !req.originalUrl.startsWith(CHANGE_PASSWORD_PATH)) {
-      res.status(403).json({ error: 'PASSWORD_CHANGE_REQUIRED' });
-      return;
-    }
 
     // Guarda quem é a pessoa no pedido para as próximas funções usarem.
     req.userId = decoded.userId;

@@ -166,13 +166,13 @@ router.post('/:id/reset-password', async (req: AuthRequest, res: Response): Prom
     return;
   }
 
-  // Modo aleatório: gera a senha, marca "deve trocar no próximo login" e devolve a
-  // senha em texto UMA vez para o administrador repassar à pessoa.
+  // Modo aleatório: gera a senha e devolve em texto UMA vez para o administrador repassar
+  // à pessoa. Nesta demonstração a troca no primeiro acesso NÃO é obrigatória.
   const generatedPassword = generateRandomPassword();
   const hashed = await bcrypt.hash(generatedPassword, 10);
   const user = await prisma.user.update({
     where: { id: req.params.id },
-    data: { password: hashed, mustChangePassword: true },
+    data: { password: hashed, mustChangePassword: false },
     select: userSelect,
   });
   res.json({ user, generatedPassword });

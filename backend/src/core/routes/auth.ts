@@ -118,11 +118,24 @@ router.post('/refresh', authMiddleware, async (req: AuthRequest, res: Response):
   res.json(issueAuthResponse(user));
 });
 
+// E-mails que não podem trocar a senha (separados por vírgula). Padrão: o usuário público de consulta.
+const PASSWORD_LOCKED_EMAILS = (process.env.PASSWORD_LOCKED_EMAILS ?? 'consulta@teste.com')
+  .split(',')
+  .map((e) => e.trim().toLowerCase())
+  .filter(Boolean);
+
 // TROCA DE SENHA: grava a nova senha criptografada e libera o acesso normal.
 router.post('/change-password', authMiddleware, async (req: AuthRequest, res: Response): Promise<void> => {
   const parsed = changePasswordSchema.safeParse(req.body);
   if (!parsed.success) {
     res.status(400).json({ error: 'Nova senha deve ter ao menos 6 caracteres' });
+    return;
+  }
+
+  // Contas travadas (usuário público de consulta da demonstração) não podem trocar a senha.
+  const current = await prisma.user.findUnique({ where: { id: req.userId }, select: { email: true } });
+  if (current && PASSWORD_LOCKED_EMAILS.includes(current.email.toLowerCase())) {
+    res.status(403).json({ error: 'A senha desta conta de demonstração não pode ser alterada' });
     return;
   }
 

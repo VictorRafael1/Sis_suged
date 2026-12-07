@@ -20,7 +20,6 @@ import { User, UserPermissions } from '@/core/types';
 // Páginas carregadas SEMPRE junto com o site (Login e troca de senha):
 import AppShell from '@/core/components/layout/AppShell';
 import LoginPage from '@/core/pages/LoginPage';
-import ForceChangePasswordPage from '@/core/pages/ForceChangePasswordPage';
 // "lazy" = a página só é baixada quando alguém a abre (deixa o site mais rápido).
 // Páginas da PLATAFORMA (valem para todos os módulos):
 const UsersPage = lazy(() => import('@/core/pages/UsersPage'));
@@ -71,12 +70,10 @@ const CalendarioDashboardPage = lazy(() => import('@/modules/calendario-pre-enem
 const CalendarioPage = lazy(() => import('@/modules/calendario-pre-enem/pages/CalendarioPage'));
 const CalendarioEventosPage = lazy(() => import('@/modules/calendario-pre-enem/pages/EventosPage'));
 
-// Porteiro de página: sem token de login, manda para /login; se a senha é provisória, exige trocar.
+// Porteiro de página: sem token de login, manda para /login.
 function PrivateRoute({ children }: { children: React.ReactNode }) {
-  const { user } = useAuth();
   const token = localStorage.getItem('token');
   if (!token) return <Navigate to="/login" replace />;
-  if (user?.mustChangePassword) return <ForceChangePasswordPage />;
   return <>{children}</>;
 }
 
