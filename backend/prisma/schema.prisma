@@ -1,0 +1,547 @@
+// ============================================================================
+// ESTRUTURA DO BANCO DE DADOS (Prisma)
+// ----------------------------------------------------------------------------
+// Cada "model" abaixo é uma TABELA do banco e cada linha dentro dele é uma COLUNA.
+// Como ler uma coluna:   nome   Tipo   [extras]
+//   String = texto | Int = número inteiro | Float = número com vírgula
+//   Boolean = verdadeiro/falso | DateTime = data e hora | Json = dados livres
+//   "?" depois do tipo = campo opcional (pode ficar vazio)
+//   "[]" = lista (ex.: Kit[] = vários kits)
+//   @id = identificador da linha | @unique = não pode repetir
+//   @default(...) = valor automático quando não informado
+//   @relation(...) = ligação com outra tabela
+//
+// COMO ALTERAR O BANCO (ex.: adicionar um campo novo):
+//   1. Edite o model aqui;
+//   2. Rode no terminal, dentro da pasta backend:  npx prisma migrate dev --name descricao
+//   3. Reinicie o servidor. (Depois ajuste as rotas e as telas que usam o campo.)
+// ATENÇÃO: nunca edite a pasta "migrations" à mão.
+// ============================================================================
+//
+generator client {
+  provider = "prisma-client-js"
+}
+
+// Banco PostgreSQL; o endereço vem da variável DATABASE_URL do arquivo .env.
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// PERFIS DE USUÁRIO: MASTER (administrador, acesso total) e OPERATOR (acesso conforme permissões).
+enum Role {
+  MASTER
+  OPERATOR
+}
+
+// TABELA DE USUÁRIOS do sistema (login, perfil e permissões por módulo).
+model User {
+  id                 String   @id @default(uuid())
+  email              String   @unique
+  password           String
+  name               String
+  role               Role     @default(OPERATOR)
+  // Permissões granulares (ignoradas para MASTER — sempre têm acesso total)
+  canManageSchools   Boolean  @default(true)
+  canManageKits      Boolean  @default(true)
+  canTransferKits    Boolean  @default(true)
+  canViewMap         Boolean  @default(true)
+  canManageGremios   Boolean  @default(true)
+  canManagePreEnem   Boolean  @default(true)
+  // Módulo UPES: só edita quem recebe a permissão explicitamente (padrão: somente leitura)
+  canManageUpes      Boolean  @default(false)
+  canManageCace      Boolean  @default(true)
+  canManageUabSuprimento Boolean @default(true)
+  // Módulo Gestores Escolar: contatos dos gestores das escolas; só edita quem recebe a permissão (padrão: somente leitura)
+  canManageGestores Boolean @default(false)
+  canManageCalendarioPreEnem Boolean @default(true)
+  mustChangePassword Boolean  @default(false)
+  createdAt          DateTime @default(now())
+}
+
+// TABELA DE ESCOLAS: cadastro compartilhado por todos os módulos (kits, grêmios, UPES...).
+model School {
+  id             String   @id @default(uuid())
+  name           String
+  // Escolas-anexo costumam compartilhar o mesmo INEP da escola-sede no censo
+  // escolar, então o INEP sozinho não identifica uma escola de forma única —
+  // a combinação (inep, name) é a chave real de unicidade.
+  inep           String
+  gre            String
+  municipio      String   @default("")
+  lat            Float
+  lng            Float
+  principalName  String
+  principalPhone String
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+  kits           Kit[]
+  gremio         Gremio?
+  upesLocais     UpesLocal[]
+
+  @@unique([inep, name])
+}
+
+// ----- MÓDULO GRÊMIO ESTUDANTIL -----
+// Situação possível de um grêmio.
+enum GremioStatus {
+  ATIVO
+  EM_ATUALIZACAO
+  INATIVO
+}
+
+// Cargos possíveis da diretoria do grêmio.
+enum CargoDiretoria {
+  PRESIDENTE
+  VICE_PRESIDENTE
+  SECRETARIO
+  TESOUREIRO
+  OUTRO
+}
+
+// Um grêmio por escola (schoolId é único). Tem vários mandatos e atividades.
+model Gremio {
+  id          String       @id @default(uuid())
+  schoolId    String       @unique
+  school      School       @relation(fields: [schoolId], references: [id])
+  estatutoUrl String?
+  // Etapas de ensino ofertadas e localização da escola (planilha GRÊMIOS ESTUDANTIS - 2026)
+  oferta      String?
+  localizacao String?      // URBANA | RURAL
+  // Técnico da Seduc responsável pelo acompanhamento do grêmio (aba do técnico na planilha)
+  tecnico     String?
+  status      GremioStatus @default(EM_ATUALIZACAO)
+  observacao  String?
+  createdAt   DateTime     @default(now())
+  updatedAt   DateTime     @updatedAt
+  mandatos    Mandato[]
+  atividades  Atividade[]
+}
+
+// Mandato = uma gestão do grêmio (posse, vigência, ata). Se o grêmio é apagado, os mandatos vão junto (Cascade).
+model Mandato {
+  id           String   @id @default(uuid())
+  gremioId     String
+  gremio       Gremio   @relation(fields: [gremioId], references: [id], onDelete: Cascade)
+  // Nulos quando a planilha de origem não trazia uma data completa; nesse caso o texto
+  // original da vigência (ex.: "04/2027", "2026/2027") fica em vigenciaTexto.
+  dataPosse    DateTime?
+  dataVigencia DateTime?
+  vigenciaTexto String?
+  ataPosseUrl  String?
+  createdAt    DateTime @default(now())
+  membros      Membro[]
+
+  @@index([gremioId])
+}
+
+// Membro da diretoria dentro de um mandato.
+model Membro {
+  id        String         @id @default(uuid())
+  mandatoId String
+  mandato   Mandato        @relation(fields: [mandatoId], references: [id], onDelete: Cascade)
+  nome      String
+  cargo     CargoDiretoria
+  contato   String?
+  createdAt DateTime       @default(now())
+
+  @@index([mandatoId])
+}
+
+// Atividade realizada pelo grêmio.
+model Atividade {
+  id        String   @id @default(uuid())
+  gremioId  String
+  gremio    Gremio   @relation(fields: [gremioId], references: [id], onDelete: Cascade)
+  titulo    String
+  descricao String?
+  data      DateTime
+  createdAt DateTime @default(now())
+
+  @@index([gremioId])
+}
+
+// ----- MÓDULO MONITORAMENTO DE KITS -----
+// Modelo de kit (ex.: Kit de Mediação). Guarda a lista-padrão de equipamentos.
+model KitModel {
+  id        String      @id @default(uuid())
+  name      String      @unique
+  equipment Equipment[]
+  kits      Kit[]
+}
+
+// Equipamento: pode pertencer a um MODELO (lista-padrão) ou a um KIT específico.
+model Equipment {
+  id         String    @id @default(uuid())
+  name       String
+  quantity   Int
+  notes      String?
+  kitModelId String?
+  kitModel   KitModel? @relation(fields: [kitModelId], references: [id])
+  kitId      String?
+  kit        Kit?      @relation(fields: [kitId], references: [id])
+
+  @@index([kitId])
+  @@index([kitModelId])
+}
+
+// Kit físico: tem código permanente (K001...), um modelo e está em uma escola.
+model Kit {
+  id         String           @id @default(uuid())
+  code       String?          @unique
+  kitModelId String
+  kitModel   KitModel         @relation(fields: [kitModelId], references: [id])
+  schoolId   String
+  school     School           @relation(fields: [schoolId], references: [id])
+  equipment  Equipment[]
+  notes      String?
+  createdAt  DateTime         @default(now())
+  updatedAt  DateTime         @updatedAt
+  transfers  TransferRecord[]
+  photos     KitPhoto[]
+
+  @@index([schoolId])
+  @@index([kitModelId])
+}
+
+// Foto de um kit (o arquivo fica em uploads/kits; aqui só o nome dele).
+model KitPhoto {
+  id           String   @id @default(uuid())
+  kitId        String
+  kit          Kit      @relation(fields: [kitId], references: [id])
+  filename     String
+  originalName String
+  mimeType     String
+  size         Int
+  uploadedBy   String?
+  uploadedAt   DateTime @default(now())
+
+  @@index([kitId])
+}
+
+// Histórico de transferência de um kit entre escolas.
+model TransferRecord {
+  id           String   @id @default(uuid())
+  kitId        String
+  kit          Kit      @relation(fields: [kitId], references: [id])
+  fromSchoolId String
+  toSchoolId   String
+  transferDate DateTime
+  notes        String?
+  recordedAt   DateTime @default(now())
+
+  @@index([kitId])
+  @@index([fromSchoolId])
+  @@index([toSchoolId])
+  @@index([transferDate])
+}
+
+// ----- MÓDULO PRÉ-ENEM -----
+// Módulo Pré-Enem: uma linha por ação realizada. Os campos comuns a vários tipos
+// de ação ficam em colunas (filtros/agregações); o restante — que varia por tipo,
+// conforme frontend/src/modules/pre-enem/constants/tipos.ts — fica em `dados`.
+model PreEnemAcao {
+  id                String    @id @default(uuid())
+  tipo              String
+  data              DateTime?
+  gre               String?
+  municipio         String?
+  alunosPresenciais Int?
+  dados             Json      @default("{}")
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+
+  @@index([tipo])
+  @@index([data])
+}
+
+// ----- MÓDULO LABORATÓRIO DE REDAÇÃO -----
+// Módulo Laboratório de Redação: uma linha por redação corrigida (IA e/ou professor),
+// importada do relatório exportado da plataforma (prisma/seed-laboratorio-redacao.ts, ou pela tela "Importar relatório" do MASTER).
+model LabRedacao {
+  id              String   @id @default(uuid())
+  aluno           String
+  envio           DateTime
+  correcao        String   // 'IA' | 'PROFESSOR'
+  corretor        String?  // nome do professor; null quando corrigida por IA
+  escolaMatricula String?
+  escolaSede      String?
+  gre             Int?
+  municipio       String?
+  notaProfessor   Int
+  notaIa          Int
+  notaFinal       Int
+  c1Nota          Int
+  c2Nota          Int
+  c3Nota          Int
+  c4Nota          Int
+  c5Nota          Int
+  c1Explicacao    String?
+  c2Explicacao    String?
+  c3Explicacao    String?
+  c4Explicacao    String?
+  c5Explicacao    String?
+  titulo          String?  // tema da redação, como no relatório (ex.: "Lab. de Redação - Presencial 2026: ...")
+  turma           String?
+  createdAt       DateTime @default(now())
+
+  @@index([gre])
+  @@index([envio])
+  @@index([correcao])
+  @@index([corretor])
+  @@index([escolaSede])
+  @@index([notaFinal])
+}
+
+// ----- MÓDULO GESTORES ESCOLAR -----
+// Módulo Gestores Escolar: uma linha por escola/unidade, com o gestor e os contatos
+// (planilha "UGERF-GDI - Contatos"). O CPF do gestor NÃO é guardado, de propósito.
+// `gre` segue o padrão oficial ("01ª GRE - Parnaíba"). Os telefones ficam como foram digitados.
+model GestorEscolar {
+  id                     String   @id @default(uuid())
+  inep                   String
+  gre                    String
+  municipio              String
+  entidade               String
+  gestor                 String
+  contato                String?
+  endereco               String?
+  email                  String?  // como digitado na planilha (pode ter mais de um e-mail)
+  segundoContato         String?  // nome/função de um segundo contato
+  segundoContatoTelefone String?
+  tempoGestao            String?  // texto livre, ex.: "Desde 07/2023 - 6 meses"
+  situacao               String   // EM ATIVIDADE | SEM SITUAÇÃO EDUCACIONAL SEDUC
+  createdAt              DateTime @default(now())
+  updatedAt              DateTime @updatedAt
+
+  @@unique([inep, entidade])
+  @@index([gre])
+  @@index([municipio])
+}
+
+// ----- MÓDULO GESTÃO ESCOLAR (histórico de gestores 2023-2026) -----
+// Uma linha por pessoa, escola, ano e função (diretor, coordenador, secretário), vinda das planilhas anuais de gestores.
+// As mudanças de gestor NÃO são guardadas: são calculadas comparando o diretor de um ano com o do ano seguinte.
+// `inep` fica vazio quando a planilha não tinha INEP e não foi possível descobri-lo. `gre` segue o padrão oficial.
+// CPF e matrícula ficam na tabela à parte GestaoEscolarPessoal, que só o MASTER consegue ler.
+model GestaoEscolar {
+  id         String   @id @default(uuid())
+  ano        Int
+  referencia String?  // aba/arquivo de origem, ex.: "OUT2023"
+  inep       String?
+  gre        String
+  municipio  String?
+  escola     String
+  funcao     String   // DIRETOR(A) | COORDENADOR(A) | SECRETARIO(A)
+  nome       String
+  portaria   String?
+  observacao String?
+  contato    String?
+  email      String?
+  createdAt  DateTime @default(now())
+
+  pessoal GestaoEscolarPessoal?
+
+  @@index([ano, funcao])
+  @@index([inep])
+  @@index([gre])
+}
+
+model GestaoEscolarPessoal {
+  id        String        @id @default(uuid())
+  gestaoId  String        @unique
+  gestao    GestaoEscolar @relation(fields: [gestaoId], references: [id], onDelete: Cascade)
+  cpf       String?
+  matricula String?
+}
+
+// ----- MÓDULO UPES -----
+// Módulo UPES: polos UAB do Piauí e os cursos ofertados em cada um
+// (planilha "Quantitativo de cursos e alunos nos 50 polos UAB-PI").
+model UpesPolo {
+  id         String       @id @default(uuid())
+  nome       String       @unique
+  mantenedor String       @default("")
+  ordem      Int?
+  lat        Float?
+  lng        Float?
+  createdAt  DateTime     @default(now())
+  updatedAt  DateTime     @updatedAt
+  ofertas    UpesOferta[]
+}
+
+model UpesOferta {
+  id            String   @id @default(uuid())
+  poloId        String
+  polo          UpesPolo @relation(fields: [poloId], references: [id], onDelete: Cascade)
+  curso         String
+  grau          String   // LICENCIATURA | BACHARELADO | TECNÓLOGO | ESPECIALIZAÇÃO
+  ies           String
+  programa      String
+  alunos        Int      @default(0)
+  anoEntrada    String   // "2023.1"
+  previsaoSaida String   // "2026.2"
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  @@unique([poloId, curso, ies, programa, anoEntrada])
+  @@index([poloId])
+  @@index([ies])
+  @@index([grau])
+}
+
+// ── UPES: Universidade Aberta do Piauí (UAPI) — locais e ofertas previstas ───────────────
+// Separado de UpesPolo/UpesOferta (polos UAB, cursos em andamento) de propósito: polo UAB e
+// polo UAPI são coisas distintas, e ofertas previstas ainda não têm alunos/IES/programa.
+
+// Registro de cada arquivo importado. Permite desfazer uma importação inteira.
+model UpesImportacao {
+  id             String               @id @default(uuid())
+  arquivo        String
+  curso          String
+  etapa          String
+  userId         String?
+  locaisCriados  Int                  @default(0)
+  ofertasCriadas Int                  @default(0)
+  createdAt      DateTime             @default(now())
+  ofertas        UpesOfertaPrevista[]
+  locais         UpesLocal[]
+}
+
+// Município/endereço onde a UAPI oferta (ou vai ofertar) cursos: o "polo UAPI".
+model UpesLocal {
+  id                    String               @id @default(uuid())
+  nome                  String               @unique // como na planilha, ex.: "Teresina - Zona Norte"
+  municipio             String // nome oficial (IBGE)
+  territorio            String               @default("")
+  gre                   String               @default("")
+  endereco              String               @default("")
+  lat                   Float?
+  lng                   Float?
+  // Escola que sedia o polo, para ligar aos kits do módulo de monitoramento
+  schoolId              String?
+  school                School?              @relation(fields: [schoolId], references: [id], onDelete: SetNull)
+  criadoPorImportacaoId String?
+  criadoPorImportacao   UpesImportacao?      @relation(fields: [criadoPorImportacaoId], references: [id], onDelete: SetNull)
+  createdAt             DateTime             @default(now())
+  updatedAt             DateTime             @updatedAt
+  ofertas               UpesOfertaPrevista[]
+
+  @@index([schoolId])
+}
+
+model UpesOfertaPrevista {
+  id             String          @id @default(uuid())
+  localId        String
+  local          UpesLocal       @relation(fields: [localId], references: [id], onDelete: Cascade)
+  curso          String
+  grau           String
+  etapa          String
+  vagas          Int?
+  kitsInformados Int? // "Total Kits" da planilha de Energias Renováveis
+  observacao     String?
+  importacaoId   String?
+  importacao     UpesImportacao? @relation(fields: [importacaoId], references: [id], onDelete: SetNull)
+  createdAt      DateTime        @default(now())
+  updatedAt      DateTime        @updatedAt
+
+  @@unique([localId, curso])
+  @@index([curso])
+}
+
+// ----- MÓDULO CACE -----
+// Módulo CACE (Coordenação de Apoio aos Conselhos Escolares): uma linha por conselho
+// escolar, importada da planilha "BANCO DE DADOS - CONSELHOS ESCOLARES"
+// (prisma/seed-cace.ts). Os campos de situação guardam o texto da planilha
+// (CONSTA / NÃO CONSTA / NÃO INFORMADO etc.); os dias em atraso são calculados
+// a partir de `vigenciaFim`.
+model CaceConselho {
+  id           String    @id @default(uuid())
+  inep         String    @unique
+  territorio   String?
+  gre          String?
+  municipio    String?
+  entidade     String
+  assinatura   String?   // CONSTA | NÃO CONSTA | NÃO INFORMADO
+  tesoureiro   String?   // EXTERNO | INTERNO | NÃO INFORMADO
+  ata          String?   // VIGENTE | FORA DA VIGÊNCIA | NÃO INFORMADO
+  calendario   String?   // ATUALIZADO | DESATUALIZADO
+  estudantes   Int?
+  conselheiros Int?
+  adequacao    String?   // ADEQUADO | INADEQUADO (conselheiros x estudantes)
+  vigenciaFim  DateTime?
+  observacao   String?
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  @@index([gre])
+  @@index([territorio])
+  @@index([vigenciaFim])
+}
+
+// ----- MÓDULO UAB / SUPRIMENTO -----
+// Módulo Suprimento de Fundos UAB: um processo de suprimento por polo em cada repasse (trimestre)
+// (trimestre), importado da planilha "Processo UAB 2026" (prisma/seed-uab-suprimento.ts).
+// `total` = consumo + serviço (calculado ao salvar). Os documentos do processo
+// (comprovantes, prestação de contas etc.) ficam em UabSuprimentoDocumento.
+model UabSuprimento {
+  id              String    @id @default(uuid())
+  repasse         Int
+  gre             Int?
+  polo            String
+  territorio      String?
+  coordenador     String?
+  processo        String?
+  linkSei         String?   // endereço do processo no SEI (opcional)
+  dataAbertura    DateTime?
+  dataPagamento   DateTime?
+  consumo         Float     @default(0)
+  servico         Float     @default(0)
+  total           Float     @default(0)
+  dataLimite      DateTime?
+  prestacaoContas DateTime?
+  observacao      String?
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
+  documentos      UabSuprimentoDocumento[]
+
+  @@unique([repasse, polo])
+  @@index([repasse])
+  @@index([gre])
+}
+
+model UabSuprimentoDocumento {
+  id            String        @id @default(uuid())
+  suprimentoId  String
+  suprimento    UabSuprimento @relation(fields: [suprimentoId], references: [id], onDelete: Cascade)
+  nome          String
+  url           String
+  createdAt     DateTime      @default(now())
+
+  @@index([suprimentoId])
+}
+
+// ----- MÓDULO CALENDÁRIO PRÉ-ENEM -----
+// Módulo Calendário Pré-Enem: um registro por evento do calendário (PDF "Calendário do Pré-Enem",
+// importado por prisma/seed-calendario-pre-enem.ts). `tipo` segue frontend/src/modules/calendario-pre-enem/constants/tipos.ts.
+// O evento é "finalizado" mudando `status` para REALIZADO (ou CANCELADO), com um relato opcional.
+model CalendarioPreEnemEvento {
+  id           String    @id @default(uuid())
+  data         DateTime
+  dataFim      DateTime?        // eventos de mais de um dia (ex.: 26 e 27)
+  tipo         String
+  titulo       String
+  gres         String[]         // nº das GREs envolvidas (["21", "18"])
+  municipio    String?
+  local        String?
+  turno        String?          // MANHÃ | TARDE
+  status       String    @default("AGENDADO") // AGENDADO | REALIZADO | ADIADO | CANCELADO
+  observacao   String?
+  finalizadoEm DateTime?
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+
+  @@index([data])
+  @@index([tipo])
+  @@index([status])
+}

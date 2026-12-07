@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+*.tsbuildinfo
+backend/uploads/
+.claude/
+
+# Nunca versionar dados reais: planilhas, exportações e arquivos pessoais
+*.xlsx
+*.xls
+*.csv
+*pessoal*
+*problemas*

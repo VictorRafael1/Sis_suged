@@ -1,0 +1,77 @@
+/* ESTILOS GLOBAIS DO SITE */
+/* Aqui ficam as fontes, a ativação do Tailwind (biblioteca de estilos usada nas classes como "text-sm", "bg-blue-600") */
+/* e poucos ajustes gerais. Quase todo o visual está nas classes dentro de cada arquivo .tsx. */
+/* Fontes hospedadas no próprio sistema (public/fonts) — sem dependência de sites externos.
+   Títulos: Cabinet Grotesk (Fontshare, licença gratuita). Texto: Plus Jakarta Sans (Google Fonts, OFL).
+   Para trocar: substitua os arquivos .woff2 e ajuste --font-body / --font-heading. */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+  src: url('/fonts/plus-jakarta-sans-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Cabinet Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/cabinet-grotesk-500.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Cabinet Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/cabinet-grotesk-700.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Cabinet Grotesk';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('/fonts/cabinet-grotesk-800.woff2') format('woff2');
+}
+
+/* Camadas do Tailwind (não remova estas três linhas). */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ajustes básicos: fontes padrão, cor de fundo e fonte dos títulos (h1 a h4). */
+@layer base {
+  :root {
+    --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-heading: 'Cabinet Grotesk', 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    @apply bg-gray-50 text-gray-900;
+    margin: 0;
+    font-family: var(--font-body);
+    font-variant-numeric: tabular-nums;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    letter-spacing: -0.005em;
+  }
+  #root {
+    width: 100%;
+    min-height: 100vh;
+    text-align: left;
+  }
+}
+
+/* Fix Leaflet default marker icons in Vite */
+/* O mapa precisa de altura e largura definidas para aparecer. */
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+}

@@ -1,0 +1,372 @@
+[
+ {
+  "data": "2026-09-01",
+  "dataFim": null,
+  "tipo": "REVISAO",
+  "titulo": "Revisao - Teresina (evento fictício)",
+  "gres": [],
+  "municipio": "TERESINA",
+  "local": "UE Dom Fictício 128",
+  "turno": "TARDE"
+ },
+ {
+  "data": "2026-09-02",
+  "dataFim": null,
+  "tipo": "AULAO",
+  "titulo": "Aulao - Barra D'Alcântara (evento fictício)",
+  "gres": [],
+  "municipio": "BARRA D'ALCÂNTARA",
+  "local": "UE Rui Fictício Barros 45",
+  "turno": "MANHÃ"
+ },
+ {
+  "data": "2026-09-04",
+  "dataFim": null,
+  "tipo": "POS_ENEM",
+  "titulo": "Pos_Enem - Coronel José Dias (evento fictício)",
+  "gres": [],
+  "municipio": "CORONEL JOSÉ DIAS",
+  "local": "UE Rui Fictício Barros 89",
+  "turno": "TARDE"
+ },
+ {
+  "data": "2026-09-05",
+  "dataFim": null,
+  "tipo": "POS_ENEM",
+  "titulo": "Pos_Enem - Santa Cruz Do Piauí (evento fictício)",
+  "gres": [],
+  "municipio": "SANTA CRUZ DO PIAUÍ",
+  "local": "CEJA Maria Imaginária 55",
+  "turno": "MANHÃ"
+ },
+ {
+  "data": "2026-09-06",
+  "dataFim": null,
+  "tipo": "QUIZZ",
+  "titulo": "Quizz - Teresina (evento fictício)",
+  "gres": [],
+  "municipio": "TERESINA",
+  "local": "UE Zélia Amostral 137",
+  "turno": "MANHÃ"
+ },
+ {
+  "data": "2026-09-11",
+  "dataFim": null,
+  "tipo": "GAME",
+  "titulo": "Game - Corrente (evento fictício)",
+  "gres": [],
+  "municipio": "CORRENTE",
+  "local": "UE Novo Horizonte 101",
+  "turno": null
+ },
+ {
+  "data": "2026-09-19",
+  "dataFim": null,
+  "tipo": "SIMULADO",
+  "titulo": "Simulado - Altos (evento fictício)",
+  "gres": [],
+  "municipio": "ALTOS",
+  "local": "UE Sol Nascente 121",
+  "turno": "TARDE"
+ },
+ {
+  "data": "2026-09-21",
+  "dataFim": null,
+  "tipo": "ESQUENTA",
+  "titulo": "Esquenta - Oeiras (evento fictício)",
+  "gres": [],
+  "municipio": "OEIRAS",
+  "local": "UE Eng. Demonstração 50",
+  "turno": null
+ },
+ {
+  "data": "2026-10-03",
+  "dataFim": null,
+  "tipo": "ESQUENTA",
+  "titulo": "Esquenta - Aroazes (evento fictício)",
+  "gres": [],
+  "municipio": "AROAZES",
+  "local": "UE Monte Verde 44",
+  "turno": "TARDE"
+ },
+ {
+  "data": "2026-10-07",
+  "dataFim": null,
+  "tipo": "AULAO",
+  "titulo": "Aulao - Caracol (evento fictício)",
+  "gres": [],
+  "municipio": "CARACOL",
+  "local": "CEEP Prof. Teste Silva 88",
+  "turno": "TARDE"
+ },
+ {
+  "data": "2026-10-12",
+  "dataFim": null,
+  "tipo": "QUIZZ",
+  "titulo": "Quizz - Lagoa De São Francisco (evento fictício)",
+  "gres": [],
+  "municipio": "LAGOA DE SÃO FRANCISCO",
+  "local": "UE Monte Verde 18",
+  "turno": "MANHÃ"
+ },
+ {
+  "data": "2026-10-14",
+  "dataFim": null,
+  "tipo": "QUIZZ",
+  "titulo": "Quizz - Baixa Grande Do Ribeiro (evento fictício)",
+  "gres": [],
+  "municipio": "BAIXA GRANDE DO RIBEIRO",
+  "local": "CEJA Dr. Amostra Lima 73",
+  "turno": "TARDE"
+ },
+ {
+  "data": "2026-10-14",
+  "dataFim": null,
+  "tipo": "PPL",
+  "titulo": "Ppl - Canavieira (evento fictício)",
+  "gres": [],
+  "municipio": "CANAVIEIRA",
+  "local": "UE Dom Fictício 66",
+  "turno": null
+ },
+ {
+  "data": "2026-10-14",
+  "dataFim": null,
+  "tipo": "ESTRADA",
+  "titulo": "Estrada - Joaquim Pires (evento fictício)",
+  "gres": [],
+  "municipio": "JOAQUIM PIRES",
+  "local": "CEJA Dom Fictício 13",
+  "turno": "TARDE"
+ },
+ {
+  "data": "2026-10-15",
+  "dataFim": null,
+  "tipo": "REVISAO",
+  "titulo": "Revisao - Batalha (evento fictício)",
+  "gres": [],
+  "municipio": "BATALHA",
+  "local": "UE Clara Ilustrativa 09",
+  "turno": "MANHÃ"
+ },
+ {
+  "data": "2026-10-18",
+  "dataFim": null,
+  "tipo": "ESTRADA",
+  "titulo": "Estrada - Cristalândia Do Piauí (evento fictício)",
+  "gres": [],
+  "municipio": "CRISTALÂNDIA DO PIAUÍ",
+  "local": "UE Jorge Hipotético 102",
+  "turno": null
+ },
+ {
+  "data": "2026-10-19",
+  "dataFim": null,
+  "tipo": "ESTRADA",
+  "titulo": "Estrada - Cajueiro Da Praia (evento fictício)",
+  "gres": [],
+  "municipio": "CAJUEIRO DA PRAIA",
+  "local": "CEEP Dr. Amostra Lima 04",
+  "turno": "TARDE"
+ },
+ {
+  "data": "2026-10-23",
+  "dataFim": null,
+  "tipo": "PPL",
+  "titulo": "Ppl - Campo Maior (evento fictício)",
+  "gres": [],
+  "municipio": "CAMPO MAIOR",
+  "local": "CETI Rui Fictício Barros 29",
+  "turno": null
+ },
+ {
+  "data": "2026-10-25",
+  "dataFim": null,
+  "tipo": "SIMULADO",
+  "titulo": "Simulado - Teresina (evento fictício)",
+  "gres": [],
+  "municipio": "TERESINA",
+  "local": "CETI Novo Horizonte 22",
+  "turno": "MANHÃ"
+ },
+ {
+  "data": "2026-10-29",
+  "dataFim": null,
+  "tipo": "ESQUENTA",
+  "titulo": "Esquenta - Elesbão Veloso (evento fictício)",
+  "gres": [],
+  "municipio": "ELESBÃO VELOSO",
+  "local": "UE Sol Nascente 46",
+  "turno": "TARDE"
+ },
+ {
+  "data": "2026-10-31",
+  "dataFim": null,
+  "tipo": "POS_ENEM",
+  "titulo": "Pos_Enem - Bom Jesus (evento fictício)",
+  "gres": [],
+  "municipio": "BOM JESUS",
+  "local": "CEEP Clara Ilustrativa 93",
+  "turno": null
+ },
+ {
+  "data": "2026-11-03",
+  "dataFim": null,
+  "tipo": "AULAO",
+  "titulo": "Aulao - Teresina (evento fictício)",
+  "gres": [],
+  "municipio": "TERESINA",
+  "local": "CETI Novo Horizonte 22",
+  "turno": null
+ },
+ {
+  "data": "2026-11-06",
+  "dataFim": null,
+  "tipo": "REVISAO",
+  "titulo": "Revisao - Barro Duro (evento fictício)",
+  "gres": [],
+  "municipio": "BARRO DURO",
+  "local": "CEEP Santos Simulado 41",
+  "turno": null
+ },
+ {
+  "data": "2026-11-07",
+  "dataFim": null,
+  "tipo": "PPL",
+  "titulo": "Ppl - Avelino Lopes (evento fictício)",
+  "gres": [],
+  "municipio": "AVELINO LOPES",
+  "local": "CETI Dr. Amostra Lima 99",
+  "turno": null
+ },
+ {
+  "data": "2026-11-07",
+  "dataFim": null,
+  "tipo": "AULAO",
+  "titulo": "Aulao - Valença Do Piauí (evento fictício)",
+  "gres": [],
+  "municipio": "VALENÇA DO PIAUÍ",
+  "local": "UE Monte Verde 43",
+  "turno": "MANHÃ"
+ },
+ {
+  "data": "2026-11-08",
+  "dataFim": "2026-11-15",
+  "tipo": "PROVA_ENEM",
+  "titulo": "Aplicação do exame (evento fictício)",
+  "gres": [],
+  "municipio": null,
+  "local": null,
+  "turno": null
+ },
+ {
+  "data": "2026-11-10",
+  "dataFim": null,
+  "tipo": "ESQUENTA",
+  "titulo": "Esquenta - Domingos Mourão (evento fictício)",
+  "gres": [],
+  "municipio": "DOMINGOS MOURÃO",
+  "local": "CEJA Esperança do Futuro 17",
+  "turno": null
+ },
+ {
+  "data": "2026-11-11",
+  "dataFim": null,
+  "tipo": "GAME",
+  "titulo": "Game - Campo Largo Do Piauí (evento fictício)",
+  "gres": [],
+  "municipio": "CAMPO LARGO DO PIAUÍ",
+  "local": "CETI Zélia Amostral 11",
+  "turno": "MANHÃ"
+ },
+ {
+  "data": "2026-11-12",
+  "dataFim": null,
+  "tipo": "QUIZZ",
+  "titulo": "Quizz - Curral Novo Do Piauí (evento fictício)",
+  "gres": [],
+  "municipio": "CURRAL NOVO DO PIAUÍ",
+  "local": "UE Padre Exemplar 117",
+  "turno": null
+ },
+ {
+  "data": "2026-11-13",
+  "dataFim": null,
+  "tipo": "QUIZZ",
+  "titulo": "Quizz - Curral Novo Do Piauí (evento fictício)",
+  "gres": [],
+  "municipio": "CURRAL NOVO DO PIAUÍ",
+  "local": "UE Padre Exemplar 117",
+  "turno": "MANHÃ"
+ },
+ {
+  "data": "2026-11-14",
+  "dataFim": null,
+  "tipo": "GAME",
+  "titulo": "Game - Boa Hora (evento fictício)",
+  "gres": [],
+  "municipio": "BOA HORA",
+  "local": "UE Eng. Demonstração 31",
+  "turno": "MANHÃ"
+ },
+ {
+  "data": "2026-11-15",
+  "dataFim": null,
+  "tipo": "AULAO",
+  "titulo": "Aulao - Joca Marques (evento fictício)",
+  "gres": [],
+  "municipio": "JOCA MARQUES",
+  "local": "UE Zélia Amostral 14",
+  "turno": "TARDE"
+ },
+ {
+  "data": "2026-11-16",
+  "dataFim": null,
+  "tipo": "AULAO",
+  "titulo": "Aulao - Curralinhos (evento fictício)",
+  "gres": [],
+  "municipio": "CURRALINHOS",
+  "local": "UE Monte Verde 124",
+  "turno": "TARDE"
+ },
+ {
+  "data": "2026-11-17",
+  "dataFim": null,
+  "tipo": "ESTRADA",
+  "titulo": "Estrada - Cocal (evento fictício)",
+  "gres": [],
+  "municipio": "COCAL",
+  "local": "UE Padre Exemplar 07",
+  "turno": null
+ },
+ {
+  "data": "2026-11-24",
+  "dataFim": null,
+  "tipo": "REVISAO",
+  "titulo": "Revisao - Caracol (evento fictício)",
+  "gres": [],
+  "municipio": "CARACOL",
+  "local": "CEEP Prof. Teste Silva 88",
+  "turno": null
+ },
+ {
+  "data": "2026-11-27",
+  "dataFim": null,
+  "tipo": "POS_ENEM",
+  "titulo": "Pos_Enem - Teresina (evento fictício)",
+  "gres": [],
+  "municipio": "TERESINA",
+  "local": "UE Novo Horizonte 144",
+  "turno": "TARDE"
+ },
+ {
+  "data": "2026-12-13",
+  "dataFim": null,
+  "tipo": "SIMULADO",
+  "titulo": "Simulado - Lagoa Do Sítio (evento fictício)",
+  "gres": [],
+  "municipio": "LAGOA DO SÍTIO",
+  "local": "UE Zélia Amostral 49",
+  "turno": null
+ }
+]

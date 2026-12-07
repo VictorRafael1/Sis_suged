@@ -1,0 +1,4 @@
+-- Migration intencionalmente vazia.
+-- No sistema original, esta migration inseria dados reais. Nesta versão de demonstração ela foi esvaziada
+-- (o nome da pasta foi mantido para preservar a ordem do histórico de migrations).
+-- Os dados fictícios de exemplo são carregados à parte, com:  npm run db:seed:demo

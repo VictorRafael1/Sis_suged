@@ -1,0 +1,1349 @@
+[
+ {
+  "tipo": "programa-pre-sisu",
+  "data": "2026-01-23",
+  "gre": null,
+  "municipio": null,
+  "alunosPresenciais": null,
+  "dados": {
+   "data": "2026-01-23",
+   "local": "Estúdio fictício",
+   "apresentadores": "João Lacerda Campos, Natália Andrade Oliveira",
+   "entrevistados1Bloco": "Juliana Uchoa Macedo",
+   "entrevistados2Bloco": "Beatriz Vasconcelos Bezerra, Fernanda Esteves Xavier",
+   "entrevistados3Bloco": "Marcos Cardoso Ibrahim, Pedro Holanda Barbosa",
+   "focoDaAcao": "Retrospectiva e expectativas (texto fictício).",
+   "equipePreEnemApoio": "Ingrid Guimarães Vasconcelos, Diego Ribeiro Barbosa",
+   "preenchidoPor": "Henrique Tavares Gomes"
+  }
+ },
+ {
+  "tipo": "programa-pre-sisu",
+  "data": "2026-02-18",
+  "gre": null,
+  "municipio": null,
+  "alunosPresenciais": null,
+  "dados": {
+   "data": "2026-02-18",
+   "local": "Estúdio fictício",
+   "apresentadores": "Pedro Ibrahim Campos, Juliana Barbosa Siqueira",
+   "entrevistados1Bloco": "Isabela Pacheco Klein",
+   "entrevistados2Bloco": "Elisa Ribeiro Zanetti, Yasmin Oliveira Gomes",
+   "entrevistados3Bloco": "Daniela Uchoa Ferraz, Henrique Jardim Andrade",
+   "focoDaAcao": "Retrospectiva e expectativas (texto fictício).",
+   "equipePreEnemApoio": "Daniela Tavares Guimarães, Bruno Ibrahim Cardoso",
+   "preenchidoPor": "Daniela Campos Vasconcelos"
+  }
+ },
+ {
+  "tipo": "visita-escolas",
+  "data": "2026-03-19",
+  "gre": "5ª",
+  "municipio": "Buriti Dos Montes",
+  "alunosPresenciais": null,
+  "dados": {
+   "data": "2026-03-19",
+   "horario": "8h às 9h30",
+   "local": "UE Santos Simulado 33",
+   "municipio": "Buriti Dos Montes",
+   "gre": "5ª",
+   "focoDaAcao": "Visita de mobilização (texto fictício).",
+   "equipePreEnemApoio": "Amanda Barbosa Fontenele, Rafael Evangelista Zanetti",
+   "preenchidoPor": "Juliana Ferraz Duarte"
+  }
+ },
+ {
+  "tipo": "visita-escolas",
+  "data": "2026-05-08",
+  "gre": "17ª",
+  "municipio": "Caridade Do Piauí",
+  "alunosPresenciais": null,
+  "dados": {
+   "data": "2026-05-08",
+   "horario": "8h às 9h30",
+   "local": "CETI Maria Imaginária 115",
+   "municipio": "Caridade Do Piauí",
+   "gre": "17ª",
+   "focoDaAcao": "Visita de mobilização (texto fictício).",
+   "equipePreEnemApoio": "Yasmin Nogueira Evangelista, Diego Siqueira Ribeiro",
+   "preenchidoPor": "Rodrigo Queiroz Resende"
+  }
+ },
+ {
+  "tipo": "visita-escolas",
+  "data": "2026-03-03",
+  "gre": "20ª",
+  "municipio": "Teresina",
+  "alunosPresenciais": null,
+  "dados": {
+   "data": "2026-03-03",
+   "horario": "8h às 9h30",
+   "local": "UE Monte Verde 139",
+   "municipio": "Teresina",
+   "gre": "20ª",
+   "focoDaAcao": "Visita de mobilização (texto fictício).",
+   "equipePreEnemApoio": "Otávio Pacheco Duarte, Amanda Barbosa Ribeiro",
+   "preenchidoPor": "Tiago Holanda Gomes"
+  }
+ },
+ {
+  "tipo": "visita-escolas",
+  "data": "2026-03-02",
+  "gre": "12ª",
+  "municipio": "Bela Vista Do Piauí",
+  "alunosPresenciais": null,
+  "dados": {
+   "data": "2026-03-02",
+   "horario": "8h às 9h30",
+   "local": "CETI Rui Fictício Barros 78",
+   "municipio": "Bela Vista Do Piauí",
+   "gre": "12ª",
+   "focoDaAcao": "Visita de mobilização (texto fictício).",
+   "equipePreEnemApoio": "Giovana Zanetti Jardim, Larissa Ibrahim Ribeiro",
+   "preenchidoPor": "Gabriel Evangelista Vasconcelos"
+  }
+ },
+ {
+  "tipo": "visita-escolas",
+  "data": "2026-05-10",
+  "gre": "16ª",
+  "municipio": "Belém Do Piauí",
+  "alunosPresenciais": null,
+  "dados": {
+   "data": "2026-05-10",
+   "horario": "8h às 9h30",
+   "local": "UE Novo Horizonte 108",
+   "municipio": "Belém Do Piauí",
+   "gre": "16ª",
+   "focoDaAcao": "Visita de mobilização (texto fictício).",
+   "equipePreEnemApoio": "Beatriz Campos Uchoa, Isabela Fontenele Tavares",
+   "preenchidoPor": "Elisa Ferraz Gomes"
+  }
+ },
+ {
+  "tipo": "visita-escolas",
+  "data": "2026-03-06",
+  "gre": "5ª",
+  "municipio": "Boa Hora",
+  "alunosPresenciais": null,
+  "dados": {
+   "data": "2026-03-06",
+   "horario": "8h às 9h30",
+   "local": "UE Eng. Demonstração 31",
+   "municipio": "Boa Hora",
+   "gre": "5ª",
+   "focoDaAcao": "Visita de mobilização (texto fictício).",
+   "equipePreEnemApoio": "Natália Andrade Xavier, Marcos Duarte Gomes",
+   "preenchidoPor": "Fernanda Queiroz Cardoso"
+  }
+ },
+ {
+  "tipo": "visita-escolas",
+  "data": "2026-05-16",
+  "gre": "11ª",
+  "municipio": "Landri Sales",
+  "alunosPresenciais": null,
+  "dados": {
+   "data": "2026-05-16",
+   "horario": "8h às 9h30",
+   "local": "UE Monte Verde 75",
+   "municipio": "Landri Sales",
+   "gre": "11ª",
+   "focoDaAcao": "Visita de mobilização (texto fictício).",
+   "equipePreEnemApoio": "Elisa Resende Tavares, Kleber Siqueira Jardim",
+   "preenchidoPor": "Rafael Resende Dantas"
+  }
+ },
+ {
+  "tipo": "visita-escolas",
+  "data": "2026-03-03",
+  "gre": "11ª",
+  "municipio": "Porto Alegre Do Piauí",
+  "alunosPresenciais": null,
+  "dados": {
+   "data": "2026-03-03",
+   "horario": "8h às 9h30",
+   "local": "CEEP Padre Exemplar 77",
+   "municipio": "Porto Alegre Do Piauí",
+   "gre": "11ª",
+   "focoDaAcao": "Visita de mobilização (texto fictício).",
+   "equipePreEnemApoio": "Natália Guimarães Resende, Tiago Duarte Ribeiro",
+   "preenchidoPor": "Carolina Pacheco Honorato"
+  }
+ },
+ {
+  "tipo": "visita-escolas",
+  "data": "2026-06-20",
+  "gre": "15ª",
+  "municipio": "Curimatá",
+  "alunosPresenciais": null,
+  "dados": {
+   "data": "2026-06-20",
+   "horario": "8h às 9h30",
+   "local": "CETI Maria Imaginária 103",
+   "municipio": "Curimatá",
+   "gre": "15ª",
+   "focoDaAcao": "Visita de mobilização (texto fictício).",
+   "equipePreEnemApoio": "Elisa Zanetti Holanda, Natália Almeida Barbosa",
+   "preenchidoPor": "Pedro Bezerra Almeida"
+  }
+ },
+ {
+  "tipo": "visita-escolas",
+  "data": "2026-04-10",
+  "gre": "7ª",
+  "municipio": "Lagoa Do Sítio",
+  "alunosPresenciais": null,
+  "dados": {
+   "data": "2026-04-10",
+   "horario": "8h às 9h30",
+   "local": "UE Zélia Amostral 49",
+   "municipio": "Lagoa Do Sítio",
+   "gre": "7ª",
+   "focoDaAcao": "Visita de mobilização (texto fictício).",
+   "equipePreEnemApoio": "Gabriel Xavier Guimarães, Gabriel Gomes Macedo",
+   "preenchidoPor": "Elisa Queiroz Uchoa"
+  }
+ },
+ {
+  "tipo": "dialogo-enem",
+  "data": "2026-04-09",
+  "gre": "4ª",
+  "municipio": "Teresina",
+  "alunosPresenciais": null,
+  "dados": {
+   "data": "2026-04-09",
+   "tipoDeAcao": "Palestra",
+   "quantidadeDeProfessores": 59,
+   "escola": "UE Rui Fictício Barros 23",
+   "local": "UE Rui Fictício Barros 23",
+   "municipio": "Teresina",
+   "gre": "4ª",
+   "preenchidoPor": "Wagner Tavares Klein"
+  }
+ },
+ {
+  "tipo": "dialogo-enem",
+  "data": "2026-06-18",
+  "gre": "18ª",
+  "municipio": "Altos",
+  "alunosPresenciais": null,
+  "dados": {
+   "data": "2026-06-18",
+   "tipoDeAcao": "Palestra",
+   "quantidadeDeProfessores": 40,
+   "escola": "UE Sol Nascente 121",
+   "local": "UE Sol Nascente 121",
+   "municipio": "Altos",
+   "gre": "18ª",
+   "preenchidoPor": "Isabela Xavier Almeida"
+  }
+ },
+ {
+  "tipo": "dialogo-enem",
+  "data": "2026-05-14",
+  "gre": "4ª",
+  "municipio": "Teresina",
+  "alunosPresenciais": null,
+  "dados": {
+   "data": "2026-05-14",
+   "tipoDeAcao": "Formação",
+   "quantidadeDeProfessores": 27,
+   "escola": "UE Rui Fictício Barros 23",
+   "local": "UE Rui Fictício Barros 23",
+   "municipio": "Teresina",
+   "gre": "4ª",
+   "preenchidoPor": "Felipe Almeida Duarte"
+  }
+ },
+ {
+  "tipo": "dialogo-enem",
+  "data": "2026-04-26",
+  "gre": "6ª",
+  "municipio": "Amarante",
+  "alunosPresenciais": null,
+  "dados": {
+   "data": "2026-04-26",
+   "tipoDeAcao": "Formação",
+   "quantidadeDeProfessores": 23,
+   "escola": "CETI Maria Imaginária 39",
+   "local": "CETI Maria Imaginária 39",
+   "municipio": "Amarante",
+   "gre": "6ª",
+   "preenchidoPor": "Carolina Esteves Dantas"
+  }
+ },
+ {
+  "tipo": "dialogo-enem",
+  "data": "2026-04-21",
+  "gre": "7ª",
+  "municipio": "Francinópolis",
+  "alunosPresenciais": null,
+  "dados": {
+   "data": "2026-04-21",
+   "tipoDeAcao": "Palestra",
+   "quantidadeDeProfessores": 52,
+   "escola": "UE Aurora Exemplo 47",
+   "local": "UE Aurora Exemplo 47",
+   "municipio": "Francinópolis",
+   "gre": "7ª",
+   "preenchidoPor": "Fábio Nogueira Ibrahim"
+  }
+ },
+ {
+  "tipo": "dialogo-enem",
+  "data": "2026-05-14",
+  "gre": "17ª",
+  "municipio": "Massapê Do Piauí",
+  "alunosPresenciais": null,
+  "dados": {
+   "data": "2026-05-14",
+   "tipoDeAcao": "Formação",
+   "quantidadeDeProfessores": 44,
+   "escola": "UE Zélia Amostral 119",
+   "local": "UE Zélia Amostral 119",
+   "municipio": "Massapê Do Piauí",
+   "gre": "17ª",
+   "preenchidoPor": "Diego Moura Esteves"
+  }
+ },
+ {
+  "tipo": "dialogo-enem",
+  "data": "2026-07-29",
+  "gre": "13ª",
+  "municipio": "Caracol",
+  "alunosPresenciais": null,
+  "dados": {
+   "data": "2026-07-29",
+   "tipoDeAcao": "Formação",
+   "quantidadeDeProfessores": 28,
+   "escola": "CEEP Prof. Teste Silva 88",
+   "local": "CEEP Prof. Teste Silva 88",
+   "municipio": "Caracol",
+   "gre": "13ª",
+   "preenchidoPor": "Fábio Esteves Klein"
+  }
+ },
+ {
+  "tipo": "dialogo-enem",
+  "data": "2026-06-08",
+  "gre": "8ª",
+  "municipio": "Santa Cruz Do Piauí",
+  "alunosPresenciais": null,
+  "dados": {
+   "data": "2026-06-08",
+   "tipoDeAcao": "Formação",
+   "quantidadeDeProfessores": 57,
+   "escola": "CEJA Maria Imaginária 55",
+   "local": "CEJA Maria Imaginária 55",
+   "municipio": "Santa Cruz Do Piauí",
+   "gre": "8ª",
+   "preenchidoPor": "Kleber Ribeiro Ribeiro"
+  }
+ },
+ {
+  "tipo": "dialogo-enem",
+  "data": "2026-04-24",
+  "gre": "7ª",
+  "municipio": "Inhuma",
+  "alunosPresenciais": null,
+  "dados": {
+   "data": "2026-04-24",
+   "tipoDeAcao": "Palestra",
+   "quantidadeDeProfessores": 49,
+   "escola": "CEJA Jorge Hipotético 48",
+   "local": "CEJA Jorge Hipotético 48",
+   "municipio": "Inhuma",
+   "gre": "7ª",
+   "preenchidoPor": "Patrícia Campos Xavier"
+  }
+ },
+ {
+  "tipo": "dialogo-enem",
+  "data": "2026-05-31",
+  "gre": "14ª",
+  "municipio": "Bom Jesus",
+  "alunosPresenciais": null,
+  "dados": {
+   "data": "2026-05-31",
+   "tipoDeAcao": "Palestra",
+   "quantidadeDeProfessores": 42,
+   "escola": "CEEP Clara Ilustrativa 93",
+   "local": "CEEP Clara Ilustrativa 93",
+   "municipio": "Bom Jesus",
+   "gre": "14ª",
+   "preenchidoPor": "Helena Siqueira Moura"
+  }
+ },
+ {
+  "tipo": "pre-enem-ppl",
+  "data": "2026-06-13",
+  "gre": "6ª",
+  "municipio": "Barro Duro",
+  "alunosPresenciais": 144,
+  "dados": {
+   "data": "2026-06-13",
+   "local": "Unidade prisional fictícia 6",
+   "municipio": "BARRO DURO",
+   "gre": "6ª",
+   "alunosPresenciais": 144,
+   "areasDeConhecimento": "Ciências da Natureza",
+   "equipeDeProfessores": "Wagner Teixeira Duarte, Letícia Resende Guimarães, Giovana Fontenele Esteves",
+   "equipeDeApoio": "Eduardo Honorato Zanetti, Rafael Vasconcelos Lacerda",
+   "preenchidoPor": "Isabela Campos Queiroz"
+  }
+ },
+ {
+  "tipo": "pre-enem-ppl",
+  "data": "2026-07-20",
+  "gre": "4ª",
+  "municipio": "Teresina",
+  "alunosPresenciais": 52,
+  "dados": {
+   "data": "2026-07-20",
+   "local": "Unidade prisional fictícia 3",
+   "municipio": "TERESINA",
+   "gre": "4ª",
+   "alunosPresenciais": 52,
+   "areasDeConhecimento": "Ciências da Natureza",
+   "equipeDeProfessores": "Ana Duarte Gomes, Elisa Ferraz Klein, Bruno Cavalcante Uchoa",
+   "equipeDeApoio": "Daniela Almeida Pacheco, Vanessa Pacheco Campos",
+   "preenchidoPor": "Ingrid Nogueira Esteves"
+  }
+ },
+ {
+  "tipo": "pre-enem-ppl",
+  "data": "2026-04-05",
+  "gre": "18ª",
+  "municipio": "José De Freitas",
+  "alunosPresenciais": 150,
+  "dados": {
+   "data": "2026-04-05",
+   "local": "Unidade prisional fictícia 7",
+   "municipio": "JOSÉ DE FREITAS",
+   "gre": "18ª",
+   "alunosPresenciais": 150,
+   "areasDeConhecimento": "Ciências da Natureza",
+   "equipeDeProfessores": "Elisa Guimarães Ribeiro, Natália Ribeiro Macedo, Amanda Ibrahim Moura",
+   "equipeDeApoio": "Larissa Guimarães Queiroz, Giovana Pacheco Gomes",
+   "preenchidoPor": "Larissa Jardim Esteves"
+  }
+ },
+ {
+  "tipo": "pre-enem-ppl",
+  "data": "2026-08-13",
+  "gre": "3ª",
+  "municipio": "Piracuruca",
+  "alunosPresenciais": 128,
+  "dados": {
+   "data": "2026-08-13",
+   "local": "Unidade prisional fictícia 9",
+   "municipio": "PIRACURUCA",
+   "gre": "3ª",
+   "alunosPresenciais": 128,
+   "areasDeConhecimento": "Ciências da Natureza",
+   "equipeDeProfessores": "Isabela Resende Dantas, Juliana Tavares Queiroz, João Guimarães Teixeira",
+   "equipeDeApoio": "Kleber Guimarães Macedo, Carolina Campos Xavier",
+   "preenchidoPor": "Ingrid Guimarães Klein"
+  }
+ },
+ {
+  "tipo": "pre-enem-ppl",
+  "data": "2026-05-11",
+  "gre": "7ª",
+  "municipio": "Barra D'Alcântara",
+  "alunosPresenciais": 101,
+  "dados": {
+   "data": "2026-05-11",
+   "local": "Unidade prisional fictícia 4",
+   "municipio": "BARRA D'ALCÂNTARA",
+   "gre": "7ª",
+   "alunosPresenciais": 101,
+   "areasDeConhecimento": "Linguagens",
+   "equipeDeProfessores": "Isabela Guimarães Oliveira, Juliana Xavier Ferraz, Helena Klein Xavier",
+   "equipeDeApoio": "Daniela Cardoso Klein, Letícia Xavier Queiroz",
+   "preenchidoPor": "Otávio Dantas Teixeira"
+  }
+ },
+ {
+  "tipo": "pre-enem-ppl",
+  "data": "2026-07-07",
+  "gre": "12ª",
+  "municipio": "Isaías Coelho",
+  "alunosPresenciais": 133,
+  "dados": {
+   "data": "2026-07-07",
+   "local": "Unidade prisional fictícia 7",
+   "municipio": "ISAÍAS COELHO",
+   "gre": "12ª",
+   "alunosPresenciais": 133,
+   "areasDeConhecimento": "Ciências Humanas",
+   "equipeDeProfessores": "Mariana Zanetti Xavier, Mariana Nogueira Evangelista, Carolina Xavier Gomes",
+   "equipeDeApoio": "Igor Evangelista Queiroz, Camila Holanda Esteves",
+   "preenchidoPor": "Kleber Ribeiro Ibrahim"
+  }
+ },
+ {
+  "tipo": "pre-enceja-ppl",
+  "data": "2026-08-27",
+  "gre": "15ª",
+  "municipio": "Gilbués",
+  "alunosPresenciais": 92,
+  "dados": {
+   "data": "2026-08-27",
+   "local": "Unidade prisional fictícia 7",
+   "municipio": "GILBUÉS",
+   "gre": "15ª",
+   "alunosPresenciais": 92,
+   "areaDeConhecimento": "Linguagens",
+   "equipeDeProfessores": "Pedro Almeida Nogueira, Rodrigo Uchoa Andrade, Ana Ibrahim Teixeira",
+   "equipeDeApoio": "Gabriel Lacerda Cavalcante, Camila Esteves Resende",
+   "preenchidoPor": "Beatriz Teixeira Fontenele"
+  }
+ },
+ {
+  "tipo": "pre-enceja-ppl",
+  "data": "2026-08-18",
+  "gre": "2ª",
+  "municipio": "Batalha",
+  "alunosPresenciais": 78,
+  "dados": {
+   "data": "2026-08-18",
+   "local": "Unidade prisional fictícia 4",
+   "municipio": "BATALHA",
+   "gre": "2ª",
+   "alunosPresenciais": 78,
+   "areaDeConhecimento": "Ciências Humanas",
+   "equipeDeProfessores": "Patrícia Bezerra Guimarães, Isabela Dantas Oliveira, Gabriel Dantas Siqueira",
+   "equipeDeApoio": "Gabriel Xavier Queiroz, Igor Campos Klein",
+   "preenchidoPor": "Patrícia Ferraz Queiroz"
+  }
+ },
+ {
+  "tipo": "pre-enceja-ppl",
+  "data": "2026-08-09",
+  "gre": "13ª",
+  "municipio": "São Raimundo Nonato",
+  "alunosPresenciais": 69,
+  "dados": {
+   "data": "2026-08-09",
+   "local": "Unidade prisional fictícia 9",
+   "municipio": "SÃO RAIMUNDO NONATO",
+   "gre": "13ª",
+   "alunosPresenciais": 69,
+   "areaDeConhecimento": "Linguagens",
+   "equipeDeProfessores": "Carlos Ferraz Uchoa, Otávio Vasconcelos Ribeiro, Rafael Nogueira Duarte",
+   "equipeDeApoio": "Daniela Zanetti Cavalcante, Giovana Guimarães Moura",
+   "preenchidoPor": "Diego Lacerda Tavares"
+  }
+ },
+ {
+  "tipo": "pre-enceja-ppl",
+  "data": "2026-04-06",
+  "gre": "1ª",
+  "municipio": "Bom Princípio",
+  "alunosPresenciais": 147,
+  "dados": {
+   "data": "2026-04-06",
+   "local": "Unidade prisional fictícia 6",
+   "municipio": "BOM PRINCÍPIO",
+   "gre": "1ª",
+   "alunosPresenciais": 147,
+   "areaDeConhecimento": "Ciências Humanas",
+   "equipeDeProfessores": "Helena Resende Siqueira, Patrícia Resende Bezerra, Henrique Xavier Siqueira",
+   "equipeDeApoio": "Marcos Jardim Jardim, Elisa Pacheco Holanda",
+   "preenchidoPor": "Beatriz Nogueira Ferraz"
+  }
+ },
+ {
+  "tipo": "pre-enceja-ppl",
+  "data": "2026-05-10",
+  "gre": "21ª",
+  "municipio": "Teresina",
+  "alunosPresenciais": 143,
+  "dados": {
+   "data": "2026-05-10",
+   "local": "Unidade prisional fictícia 8",
+   "municipio": "TERESINA",
+   "gre": "21ª",
+   "alunosPresenciais": 143,
+   "areaDeConhecimento": "Linguagens",
+   "equipeDeProfessores": "João Campos Esteves, Elisa Bezerra Ibrahim, Mariana Honorato Nogueira",
+   "equipeDeApoio": "Bruno Zanetti Siqueira, Juliana Xavier Zanetti",
+   "preenchidoPor": "Tiago Siqueira Zanetti"
+  }
+ },
+ {
+  "tipo": "pre-enceja-ppl",
+  "data": "2026-08-31",
+  "gre": "21ª",
+  "municipio": "Teresina",
+  "alunosPresenciais": 109,
+  "dados": {
+   "data": "2026-08-31",
+   "local": "Unidade prisional fictícia 9",
+   "municipio": "TERESINA",
+   "gre": "21ª",
+   "alunosPresenciais": 109,
+   "areaDeConhecimento": "Matemática",
+   "equipeDeProfessores": "Juliana Guimarães Oliveira, Larissa Jardim Oliveira, Henrique Holanda Ibrahim",
+   "equipeDeApoio": "Henrique Oliveira Klein, Juliana Honorato Barbosa",
+   "preenchidoPor": "Isabela Tavares Ferraz"
+  }
+ },
+ {
+  "tipo": "quizz-enem",
+  "data": "2026-08-17",
+  "gre": null,
+  "municipio": null,
+  "alunosPresenciais": null,
+  "dados": {
+   "gresParticipantes": "3ª x 5ª",
+   "dataDeGravacao": "2026-08-17",
+   "dataDeExibicao": "2026-08-17",
+   "greVencedora": "5ª",
+   "pontuacao": "12 x 10",
+   "alunosPresenciais": "60",
+   "escolasParticipantes": "6",
+   "preenchidoPor": "Patrícia Cavalcante Andrade"
+  }
+ },
+ {
+  "tipo": "quizz-enem",
+  "data": "2026-08-28",
+  "gre": null,
+  "municipio": null,
+  "alunosPresenciais": null,
+  "dados": {
+   "gresParticipantes": "3ª x 5ª",
+   "dataDeGravacao": "2026-08-28",
+   "dataDeExibicao": "2026-08-28",
+   "greVencedora": "5ª",
+   "pontuacao": "12 x 10",
+   "alunosPresenciais": "60",
+   "escolasParticipantes": "6",
+   "preenchidoPor": "Carlos Queiroz Lacerda"
+  }
+ },
+ {
+  "tipo": "quizz-enem",
+  "data": "2026-08-24",
+  "gre": null,
+  "municipio": null,
+  "alunosPresenciais": null,
+  "dados": {
+   "gresParticipantes": "3ª x 5ª",
+   "dataDeGravacao": "2026-08-24",
+   "dataDeExibicao": "2026-08-24",
+   "greVencedora": "5ª",
+   "pontuacao": "12 x 10",
+   "alunosPresenciais": "60",
+   "escolasParticipantes": "6",
+   "preenchidoPor": "Larissa Esteves Pacheco"
+  }
+ },
+ {
+  "tipo": "quizz-enem",
+  "data": "2026-08-22",
+  "gre": null,
+  "municipio": null,
+  "alunosPresenciais": null,
+  "dados": {
+   "gresParticipantes": "3ª x 5ª",
+   "dataDeGravacao": "2026-08-22",
+   "dataDeExibicao": "2026-08-22",
+   "greVencedora": "5ª",
+   "pontuacao": "12 x 10",
+   "alunosPresenciais": "60",
+   "escolasParticipantes": "6",
+   "preenchidoPor": "Larissa Resende Resende"
+  }
+ },
+ {
+  "tipo": "quizz-enem",
+  "data": "2026-09-08",
+  "gre": null,
+  "municipio": null,
+  "alunosPresenciais": null,
+  "dados": {
+   "gresParticipantes": "3ª x 5ª",
+   "dataDeGravacao": "2026-09-08",
+   "dataDeExibicao": "2026-09-08",
+   "greVencedora": "5ª",
+   "pontuacao": "12 x 10",
+   "alunosPresenciais": "60",
+   "escolasParticipantes": "6",
+   "preenchidoPor": "Elisa Evangelista Jardim"
+  }
+ },
+ {
+  "tipo": "quizz-enem",
+  "data": "2026-08-16",
+  "gre": null,
+  "municipio": null,
+  "alunosPresenciais": null,
+  "dados": {
+   "gresParticipantes": "3ª x 5ª",
+   "dataDeGravacao": "2026-08-16",
+   "dataDeExibicao": "2026-08-16",
+   "greVencedora": "5ª",
+   "pontuacao": "12 x 10",
+   "alunosPresenciais": "60",
+   "escolasParticipantes": "6",
+   "preenchidoPor": "João Lacerda Bezerra"
+  }
+ },
+ {
+  "tipo": "pre-enem-na-estrada",
+  "data": "2026-09-13",
+  "gre": "1ª",
+  "municipio": "Parnaiba",
+  "alunosPresenciais": 296,
+  "dados": {
+   "data": "2026-09-13",
+   "gre": "1ª",
+   "municipio": "Parnaiba",
+   "local": "UE Aurora Exemplo 01 (local fictício)",
+   "alunosPresenciais": 296,
+   "componenteCurricular": "Matemática",
+   "equipeDeProfessores": "Helena Ribeiro Fontenele, Natália Lacerda Dantas, Rodrigo Ribeiro Jardim",
+   "linkDoYoutube": "https://exemplo.test/video/967185",
+   "quantidadeDeVisualizacoes": 8070,
+   "visualizacaoEmTempoReal": 1037,
+   "quantasEscolasEstavamPresentes": 9,
+   "quantasCidadesEstavamPresentes": "3",
+   "equipePresente": "Letícia Xavier Bezerra, Camila Queiroz Ferraz, Bruno Lacerda Siqueira, Tiago Ferraz Cavalcante",
+   "ocorreuAtivacaoDeMarca": "Não",
+   "diaria": 2,
+   "valorPnae": 2377.71,
+   "valorPactue": 2346.61,
+   "preenchidoPor": "Letícia Almeida Teixeira"
+  }
+ },
+ {
+  "tipo": "pre-enem-na-estrada",
+  "data": "2026-07-04",
+  "gre": "19ª",
+  "municipio": "Teresina",
+  "alunosPresenciais": 800,
+  "dados": {
+   "data": "2026-07-04",
+   "gre": "19ª",
+   "municipio": "Teresina",
+   "local": "UE Esperança do Futuro 133 (local fictício)",
+   "alunosPresenciais": 800,
+   "componenteCurricular": "Matemática",
+   "equipeDeProfessores": "Rafael Andrade Ribeiro, Letícia Klein Cavalcante, Patrícia Cardoso Oliveira",
+   "linkDoYoutube": "https://exemplo.test/video/402483",
+   "quantidadeDeVisualizacoes": 1869,
+   "visualizacaoEmTempoReal": 311,
+   "quantasEscolasEstavamPresentes": 6,
+   "quantasCidadesEstavamPresentes": "14",
+   "equipePresente": "Natália Klein Jardim, Daniela Duarte Resende, Marcos Vasconcelos Cavalcante, Kleber Macedo Ferraz",
+   "ocorreuAtivacaoDeMarca": "Não",
+   "diaria": 2,
+   "valorPnae": 2095.01,
+   "valorPactue": 600.62,
+   "preenchidoPor": "Rafael Oliveira Vasconcelos"
+  }
+ },
+ {
+  "tipo": "pre-enem-na-estrada",
+  "data": "2026-04-01",
+  "gre": "11ª",
+  "municipio": "Porto Alegre Do Piauí",
+  "alunosPresenciais": 413,
+  "dados": {
+   "data": "2026-04-01",
+   "gre": "11ª",
+   "municipio": "Porto Alegre Do Piauí",
+   "local": "CEEP Padre Exemplar 77 (local fictício)",
+   "alunosPresenciais": 413,
+   "componenteCurricular": "Redação",
+   "equipeDeProfessores": "Bruno Barbosa Esteves, Letícia Guimarães Cavalcante, Fernanda Duarte Pacheco",
+   "linkDoYoutube": "https://exemplo.test/video/156662",
+   "quantidadeDeVisualizacoes": 4147,
+   "visualizacaoEmTempoReal": 1476,
+   "quantasEscolasEstavamPresentes": 15,
+   "quantasCidadesEstavamPresentes": "4",
+   "equipePresente": "Beatriz Jardim Andrade, Isabela Cavalcante Ribeiro, Beatriz Guimarães Nogueira, Otávio Xavier Ibrahim",
+   "ocorreuAtivacaoDeMarca": "Não",
+   "diaria": 2,
+   "valorPnae": 2647.98,
+   "valorPactue": 623.98,
+   "preenchidoPor": "Wagner Gomes Vasconcelos"
+  }
+ },
+ {
+  "tipo": "pre-enem-na-estrada",
+  "data": "2026-04-28",
+  "gre": "2ª",
+  "municipio": "Cabeceiras Do Piauí",
+  "alunosPresenciais": 585,
+  "dados": {
+   "data": "2026-04-28",
+   "gre": "2ª",
+   "municipio": "Cabeceiras Do Piauí",
+   "local": "CEJA Monte Verde 10 (local fictício)",
+   "alunosPresenciais": 585,
+   "componenteCurricular": "Redação",
+   "equipeDeProfessores": "Patrícia Uchoa Nogueira, Tiago Teixeira Oliveira, Kleber Fontenele Bezerra",
+   "linkDoYoutube": "https://exemplo.test/video/426549",
+   "quantidadeDeVisualizacoes": 2203,
+   "visualizacaoEmTempoReal": 1199,
+   "quantasEscolasEstavamPresentes": 8,
+   "quantasCidadesEstavamPresentes": "12",
+   "equipePresente": "Ingrid Ibrahim Holanda, Gabriel Cavalcante Vasconcelos, Isabela Ibrahim Xavier, Carlos Klein Duarte",
+   "ocorreuAtivacaoDeMarca": "Não",
+   "diaria": 1,
+   "valorPnae": 2232.34,
+   "valorPactue": 1772.66,
+   "preenchidoPor": "Helena Lacerda Cardoso"
+  }
+ },
+ {
+  "tipo": "pre-enem-na-estrada",
+  "data": "2026-08-14",
+  "gre": "8ª",
+  "municipio": "Colônia Do Piauí",
+  "alunosPresenciais": 168,
+  "dados": {
+   "data": "2026-08-14",
+   "gre": "8ª",
+   "municipio": "Colônia Do Piauí",
+   "local": "CETI Cecília Modelo 53 (local fictício)",
+   "alunosPresenciais": 168,
+   "componenteCurricular": "História",
+   "equipeDeProfessores": "Bruno Tavares Guimarães, Rodrigo Duarte Oliveira, Giovana Campos Andrade",
+   "linkDoYoutube": "https://exemplo.test/video/370762",
+   "quantidadeDeVisualizacoes": 4416,
+   "visualizacaoEmTempoReal": 1248,
+   "quantasEscolasEstavamPresentes": 3,
+   "quantasCidadesEstavamPresentes": "7",
+   "equipePresente": "Camila Cavalcante Gomes, Rodrigo Ibrahim Jardim, Wagner Gomes Holanda, Marcos Dantas Barbosa",
+   "ocorreuAtivacaoDeMarca": "Não",
+   "diaria": 2,
+   "valorPnae": 1672.27,
+   "valorPactue": 2452.05,
+   "preenchidoPor": "Giovana Ribeiro Jardim"
+  }
+ },
+ {
+  "tipo": "pre-enem-na-estrada",
+  "data": "2026-04-27",
+  "gre": "1ª",
+  "municipio": "Buriti Dos Lopes",
+  "alunosPresenciais": 329,
+  "dados": {
+   "data": "2026-04-27",
+   "gre": "1ª",
+   "municipio": "Buriti Dos Lopes",
+   "local": "UE Jorge Hipotético 03 (local fictício)",
+   "alunosPresenciais": 329,
+   "componenteCurricular": "Redação",
+   "equipeDeProfessores": "Lucas Pacheco Duarte, Lucas Duarte Tavares, Eduardo Ribeiro Uchoa",
+   "linkDoYoutube": "https://exemplo.test/video/273574",
+   "quantidadeDeVisualizacoes": 591,
+   "visualizacaoEmTempoReal": 1373,
+   "quantasEscolasEstavamPresentes": 15,
+   "quantasCidadesEstavamPresentes": "2",
+   "equipePresente": "Diego Ribeiro Pacheco, Henrique Pacheco Dantas, Marcos Uchoa Campos, Carlos Pacheco Andrade",
+   "ocorreuAtivacaoDeMarca": "Não",
+   "diaria": 2,
+   "valorPnae": 873.11,
+   "valorPactue": 2455.51,
+   "preenchidoPor": "Pedro Honorato Pacheco"
+  }
+ },
+ {
+  "tipo": "pre-enem-na-estrada",
+  "data": "2026-08-22",
+  "gre": "6ª",
+  "municipio": "Regeneração",
+  "alunosPresenciais": 276,
+  "dados": {
+   "data": "2026-08-22",
+   "gre": "6ª",
+   "municipio": "Regeneração",
+   "local": "UE Eng. Demonstração 36 (local fictício)",
+   "alunosPresenciais": 276,
+   "componenteCurricular": "Redação",
+   "equipeDeProfessores": "Fábio Zanetti Evangelista, Gabriel Andrade Bezerra, Ana Duarte Esteves",
+   "linkDoYoutube": "https://exemplo.test/video/966774",
+   "quantidadeDeVisualizacoes": 7902,
+   "visualizacaoEmTempoReal": 259,
+   "quantasEscolasEstavamPresentes": 3,
+   "quantasCidadesEstavamPresentes": "3",
+   "equipePresente": "Marcos Honorato Jardim, Sabrina Xavier Almeida, Camila Duarte Fontenele, Carolina Duarte Oliveira",
+   "ocorreuAtivacaoDeMarca": "Não",
+   "diaria": 3,
+   "valorPnae": 2224.23,
+   "valorPactue": 1212.35,
+   "preenchidoPor": "Natália Oliveira Andrade"
+  }
+ },
+ {
+  "tipo": "pre-enem-na-estrada",
+  "data": "2026-06-09",
+  "gre": "15ª",
+  "municipio": "Avelino Lopes",
+  "alunosPresenciais": 710,
+  "dados": {
+   "data": "2026-06-09",
+   "gre": "15ª",
+   "municipio": "Avelino Lopes",
+   "local": "CETI Dr. Amostra Lima 99 (local fictício)",
+   "alunosPresenciais": 710,
+   "componenteCurricular": "Matemática",
+   "equipeDeProfessores": "Bruno Teixeira Ferraz, Bruno Uchoa Macedo, Henrique Tavares Jardim",
+   "linkDoYoutube": "https://exemplo.test/video/236059",
+   "quantidadeDeVisualizacoes": 853,
+   "visualizacaoEmTempoReal": 283,
+   "quantasEscolasEstavamPresentes": 20,
+   "quantasCidadesEstavamPresentes": "3",
+   "equipePresente": "Carlos Barbosa Campos, Camila Cardoso Moura, Beatriz Almeida Teixeira, Carlos Klein Vasconcelos",
+   "ocorreuAtivacaoDeMarca": "Não",
+   "diaria": 1,
+   "valorPnae": 2069.51,
+   "valorPactue": 2144.71,
+   "preenchidoPor": "Kleber Resende Oliveira"
+  }
+ },
+ {
+  "tipo": "pre-enem-na-estrada",
+  "data": "2026-05-17",
+  "gre": "9ª",
+  "municipio": "Dom Expedito Lopes",
+  "alunosPresenciais": 832,
+  "dados": {
+   "data": "2026-05-17",
+   "gre": "9ª",
+   "municipio": "Dom Expedito Lopes",
+   "local": "CEJA Cecília Modelo 60 (local fictício)",
+   "alunosPresenciais": 832,
+   "componenteCurricular": "Redação",
+   "equipeDeProfessores": "Felipe Andrade Pacheco, Gabriel Dantas Barbosa, Rodrigo Siqueira Xavier",
+   "linkDoYoutube": "https://exemplo.test/video/113725",
+   "quantidadeDeVisualizacoes": 3484,
+   "visualizacaoEmTempoReal": 1133,
+   "quantasEscolasEstavamPresentes": 22,
+   "quantasCidadesEstavamPresentes": "4",
+   "equipePresente": "Larissa Resende Zanetti, Patrícia Campos Cardoso, Carolina Tavares Andrade, Wagner Bezerra Esteves",
+   "ocorreuAtivacaoDeMarca": "Não",
+   "diaria": 2,
+   "valorPnae": 2507.82,
+   "valorPactue": 1940.29,
+   "preenchidoPor": "Daniela Gomes Esteves"
+  }
+ },
+ {
+  "tipo": "pre-enem-na-estrada",
+  "data": "2026-04-09",
+  "gre": "19ª",
+  "municipio": "Teresina",
+  "alunosPresenciais": 648,
+  "dados": {
+   "data": "2026-04-09",
+   "gre": "19ª",
+   "municipio": "Teresina",
+   "local": "UE Dom Fictício 128 (local fictício)",
+   "alunosPresenciais": 648,
+   "componenteCurricular": "Biologia",
+   "equipeDeProfessores": "Tiago Fontenele Dantas, Wagner Zanetti Queiroz, Kleber Gomes Pacheco",
+   "linkDoYoutube": "https://exemplo.test/video/290893",
+   "quantidadeDeVisualizacoes": 4268,
+   "visualizacaoEmTempoReal": 251,
+   "quantasEscolasEstavamPresentes": 10,
+   "quantasCidadesEstavamPresentes": "12",
+   "equipePresente": "Eduardo Fontenele Teixeira, Felipe Nogueira Honorato, Yasmin Bezerra Almeida, Carlos Dantas Barbosa",
+   "ocorreuAtivacaoDeMarca": "Não",
+   "diaria": 2,
+   "valorPnae": 1748.12,
+   "valorPactue": 2381.13,
+   "preenchidoPor": "Giovana Nogueira Moura"
+  }
+ },
+ {
+  "tipo": "pre-enem-na-estrada",
+  "data": "2026-04-25",
+  "gre": "16ª",
+  "municipio": "Francisco Santos",
+  "alunosPresenciais": 470,
+  "dados": {
+   "data": "2026-04-25",
+   "gre": "16ª",
+   "municipio": "Francisco Santos",
+   "local": "UE Cecília Modelo 112 (local fictício)",
+   "alunosPresenciais": 470,
+   "componenteCurricular": "Biologia",
+   "equipeDeProfessores": "Natália Guimarães Pacheco, Elisa Nogueira Siqueira, Fernanda Almeida Klein",
+   "linkDoYoutube": "https://exemplo.test/video/818206",
+   "quantidadeDeVisualizacoes": 2883,
+   "visualizacaoEmTempoReal": 593,
+   "quantasEscolasEstavamPresentes": 11,
+   "quantasCidadesEstavamPresentes": "3",
+   "equipePresente": "Fábio Dantas Queiroz, Ana Tavares Pacheco, Bruno Vasconcelos Tavares, Lucas Zanetti Barbosa",
+   "ocorreuAtivacaoDeMarca": "Não",
+   "diaria": 2,
+   "valorPnae": 734.87,
+   "valorPactue": 1395.19,
+   "preenchidoPor": "Isabela Ibrahim Gomes"
+  }
+ },
+ {
+  "tipo": "pre-enem-na-estrada",
+  "data": "2026-04-20",
+  "gre": "12ª",
+  "municipio": "Bela Vista Do Piauí",
+  "alunosPresenciais": 647,
+  "dados": {
+   "data": "2026-04-20",
+   "gre": "12ª",
+   "municipio": "Bela Vista Do Piauí",
+   "local": "CETI Rui Fictício Barros 78 (local fictício)",
+   "alunosPresenciais": 647,
+   "componenteCurricular": "Biologia",
+   "equipeDeProfessores": "Fábio Ferraz Ferraz, Rafael Lacerda Honorato, Fábio Cavalcante Duarte",
+   "linkDoYoutube": "https://exemplo.test/video/198791",
+   "quantidadeDeVisualizacoes": 1695,
+   "visualizacaoEmTempoReal": 308,
+   "quantasEscolasEstavamPresentes": 23,
+   "quantasCidadesEstavamPresentes": "8",
+   "equipePresente": "Bruno Andrade Pacheco, Rafael Uchoa Cardoso, Camila Campos Campos, Vanessa Duarte Gomes",
+   "ocorreuAtivacaoDeMarca": "Não",
+   "diaria": 1,
+   "valorPnae": 2356.23,
+   "valorPactue": 1044.21,
+   "preenchidoPor": "Yasmin Uchoa Esteves"
+  }
+ },
+ {
+  "tipo": "pre-enem-seduc-game",
+  "data": "2026-04-26",
+  "gre": null,
+  "municipio": null,
+  "alunosPresenciais": 799,
+  "dados": {
+   "data": "2026-04-26",
+   "acao": "Pré-Enem GAME (fictício)",
+   "local": "Centro de eventos fictício",
+   "gresParticipantes": "4ª; 19ª; 20ª e 21ª",
+   "alunosPresenciais": 799,
+   "equipeDeApoio": "Larissa Resende Klein, Ingrid Moura Esteves, Ana Siqueira Duarte",
+   "disciplinas": "Todas",
+   "equipeDeProfessores": "Carolina Moura Tavares, Diego Lacerda Cavalcante, Natália Siqueira Ferraz, Natália Moura Barbosa",
+   "linkDaTransmissao": "https://exemplo.test/video/275825",
+   "visualizacaoEmTempoReal": 534,
+   "quantidadeDeVisualizacoes": 2672,
+   "preenchidoPor": "Wagner Campos Uchoa"
+  }
+ },
+ {
+  "tipo": "pre-enem-seduc-game",
+  "data": "2026-04-18",
+  "gre": null,
+  "municipio": null,
+  "alunosPresenciais": 931,
+  "dados": {
+   "data": "2026-04-18",
+   "acao": "Pré-Enem GAME (fictício)",
+   "local": "Centro de eventos fictício",
+   "gresParticipantes": "4ª; 19ª; 20ª e 21ª",
+   "alunosPresenciais": 931,
+   "equipeDeApoio": "Eduardo Campos Barbosa, Eduardo Klein Zanetti, Henrique Cardoso Evangelista",
+   "disciplinas": "Todas",
+   "equipeDeProfessores": "Juliana Xavier Jardim, Rafael Siqueira Bezerra, Juliana Bezerra Ribeiro, Yasmin Uchoa Holanda",
+   "linkDaTransmissao": "https://exemplo.test/video/609169",
+   "visualizacaoEmTempoReal": 1339,
+   "quantidadeDeVisualizacoes": 8033,
+   "preenchidoPor": "Wagner Queiroz Vasconcelos"
+  }
+ },
+ {
+  "tipo": "pre-enem-seduc-game",
+  "data": "2026-05-24",
+  "gre": null,
+  "municipio": null,
+  "alunosPresenciais": 1154,
+  "dados": {
+   "data": "2026-05-24",
+   "acao": "Pré-Enem GAME (fictício)",
+   "local": "Centro de eventos fictício",
+   "gresParticipantes": "4ª; 19ª; 20ª e 21ª",
+   "alunosPresenciais": 1154,
+   "equipeDeApoio": "Eduardo Ferraz Fontenele, Helena Evangelista Vasconcelos, Daniela Dantas Cardoso",
+   "disciplinas": "Todas",
+   "equipeDeProfessores": "Sabrina Honorato Duarte, Helena Oliveira Vasconcelos, Tiago Almeida Andrade, Fábio Xavier Almeida",
+   "linkDaTransmissao": "https://exemplo.test/video/216162",
+   "visualizacaoEmTempoReal": 1743,
+   "quantidadeDeVisualizacoes": 12895,
+   "preenchidoPor": "Diego Guimarães Zanetti"
+  }
+ },
+ {
+  "tipo": "esquenta-enem",
+  "data": "2026-06-18",
+  "gre": "15ª",
+  "municipio": "Barreiras Do Piauí",
+  "alunosPresenciais": 107,
+  "dados": {
+   "data": "2026-06-18",
+   "tipoDeAcao": "Escolar",
+   "alunosPresenciais": 107,
+   "local": "CEJA Prof. Teste Silva 100",
+   "municipio": "Barreiras Do Piauí",
+   "gre": "15ª",
+   "disciplinas": "Redação",
+   "professor": "Igor Teixeira Xavier",
+   "preenchidoPor": "Natália Resende Ferraz",
+   "diaria": 0
+  }
+ },
+ {
+  "tipo": "esquenta-enem",
+  "data": "2026-08-10",
+  "gre": "17ª",
+  "municipio": "Betânia Do Piauí",
+  "alunosPresenciais": 230,
+  "dados": {
+   "data": "2026-08-10",
+   "tipoDeAcao": "Regional",
+   "alunosPresenciais": 230,
+   "local": "UE Rui Fictício Barros 114",
+   "municipio": "Betânia Do Piauí",
+   "gre": "17ª",
+   "disciplinas": "Matemática",
+   "professor": "Beatriz Cavalcante Macedo",
+   "preenchidoPor": "Sabrina Holanda Gomes",
+   "diaria": 0
+  }
+ },
+ {
+  "tipo": "esquenta-enem",
+  "data": "2026-03-11",
+  "gre": "19ª",
+  "municipio": "Teresina",
+  "alunosPresenciais": 96,
+  "dados": {
+   "data": "2026-03-11",
+   "tipoDeAcao": "Escolar",
+   "alunosPresenciais": 96,
+   "local": "CETI Maria Imaginária 129",
+   "municipio": "Teresina",
+   "gre": "19ª",
+   "disciplinas": "Linguagens",
+   "professor": "Vanessa Cardoso Xavier",
+   "preenchidoPor": "Henrique Barbosa Andrade",
+   "diaria": 1
+  }
+ },
+ {
+  "tipo": "esquenta-enem",
+  "data": "2026-07-22",
+  "gre": "10ª",
+  "municipio": "Canavieira",
+  "alunosPresenciais": 160,
+  "dados": {
+   "data": "2026-07-22",
+   "tipoDeAcao": "Escolar",
+   "alunosPresenciais": 160,
+   "local": "UE Dom Fictício 66",
+   "municipio": "Canavieira",
+   "gre": "10ª",
+   "disciplinas": "Matemática",
+   "professor": "Giovana Moura Barbosa",
+   "preenchidoPor": "Isabela Barbosa Queiroz",
+   "diaria": 0
+  }
+ },
+ {
+  "tipo": "esquenta-enem",
+  "data": "2026-03-21",
+  "gre": "20ª",
+  "municipio": "Teresina",
+  "alunosPresenciais": 234,
+  "dados": {
+   "data": "2026-03-21",
+   "tipoDeAcao": "Regional",
+   "alunosPresenciais": 234,
+   "local": "UE Monte Verde 139",
+   "municipio": "Teresina",
+   "gre": "20ª",
+   "disciplinas": "Matemática",
+   "professor": "Lucas Uchoa Queiroz",
+   "preenchidoPor": "Sabrina Ribeiro Cardoso",
+   "diaria": 1
+  }
+ },
+ {
+  "tipo": "esquenta-enem",
+  "data": "2026-05-22",
+  "gre": "7ª",
+  "municipio": "Lagoa Do Sítio",
+  "alunosPresenciais": 91,
+  "dados": {
+   "data": "2026-05-22",
+   "tipoDeAcao": "Regional",
+   "alunosPresenciais": 91,
+   "local": "UE Zélia Amostral 49",
+   "municipio": "Lagoa Do Sítio",
+   "gre": "7ª",
+   "disciplinas": "Redação",
+   "professor": "Elisa Xavier Cardoso",
+   "preenchidoPor": "Letícia Campos Ribeiro",
+   "diaria": 1
+  }
+ },
+ {
+  "tipo": "esquenta-enem",
+  "data": "2026-10-16",
+  "gre": "8ª",
+  "municipio": "Colônia Do Piauí",
+  "alunosPresenciais": 92,
+  "dados": {
+   "data": "2026-10-16",
+   "tipoDeAcao": "Escolar",
+   "alunosPresenciais": 92,
+   "local": "CETI Cecília Modelo 53",
+   "municipio": "Colônia Do Piauí",
+   "gre": "8ª",
+   "disciplinas": "Linguagens",
+   "professor": "Wagner Ribeiro Ribeiro",
+   "preenchidoPor": "Kleber Klein Ferraz",
+   "diaria": 1
+  }
+ },
+ {
+  "tipo": "esquenta-enem",
+  "data": "2026-06-13",
+  "gre": "14ª",
+  "municipio": "Eliseu Martins",
+  "alunosPresenciais": 51,
+  "dados": {
+   "data": "2026-06-13",
+   "tipoDeAcao": "Escolar",
+   "alunosPresenciais": 51,
+   "local": "UE Eng. Demonstração 97",
+   "municipio": "Eliseu Martins",
+   "gre": "14ª",
+   "disciplinas": "Linguagens",
+   "professor": "Carlos Esteves Evangelista",
+   "preenchidoPor": "Patrícia Ferraz Teixeira",
+   "diaria": 0
+  }
+ },
+ {
+  "tipo": "esquenta-enem",
+  "data": "2026-09-04",
+  "gre": "21ª",
+  "municipio": "Teresina",
+  "alunosPresenciais": 95,
+  "dados": {
+   "data": "2026-09-04",
+   "tipoDeAcao": "Regional",
+   "alunosPresenciais": 95,
+   "local": "CETI Prof. Teste Silva 141",
+   "municipio": "Teresina",
+   "gre": "21ª",
+   "disciplinas": "Redação",
+   "professor": "Rafael Duarte Duarte",
+   "preenchidoPor": "Daniela Campos Resende",
+   "diaria": 0
+  }
+ },
+ {
+  "tipo": "esquenta-enem",
+  "data": "2026-05-28",
+  "gre": "19ª",
+  "municipio": "Teresina",
+  "alunosPresenciais": 187,
+  "dados": {
+   "data": "2026-05-28",
+   "tipoDeAcao": "Regional",
+   "alunosPresenciais": 187,
+   "local": "UE Dom Fictício 128",
+   "municipio": "Teresina",
+   "gre": "19ª",
+   "disciplinas": "Linguagens",
+   "professor": "Camila Andrade Campos",
+   "preenchidoPor": "Bruno Zanetti Campos",
+   "diaria": 0
+  }
+ },
+ {
+  "tipo": "esquenta-enem",
+  "data": "2026-09-28",
+  "gre": "12ª",
+  "municipio": "Capitão Gervásio Oliveira",
+  "alunosPresenciais": 93,
+  "dados": {
+   "data": "2026-09-28",
+   "tipoDeAcao": "Escolar",
+   "alunosPresenciais": 93,
+   "local": "CEEP Padre Exemplar 82",
+   "municipio": "Capitão Gervásio Oliveira",
+   "gre": "12ª",
+   "disciplinas": "Linguagens",
+   "professor": "Isabela Cavalcante Holanda",
+   "preenchidoPor": "Kleber Almeida Gomes",
+   "diaria": 1
+  }
+ },
+ {
+  "tipo": "esquenta-enem",
+  "data": "2026-08-02",
+  "gre": "2ª",
+  "municipio": "Batalha",
+  "alunosPresenciais": 133,
+  "dados": {
+   "data": "2026-08-02",
+   "tipoDeAcao": "Regional",
+   "alunosPresenciais": 133,
+   "local": "UE Clara Ilustrativa 09",
+   "municipio": "Batalha",
+   "gre": "2ª",
+   "disciplinas": "Linguagens",
+   "professor": "Ana Guimarães Gomes",
+   "preenchidoPor": "Carolina Jardim Moura",
+   "diaria": 1
+  }
+ },
+ {
+  "tipo": "esquenta-enem",
+  "data": "2026-06-30",
+  "gre": "21ª",
+  "municipio": "Teresina",
+  "alunosPresenciais": 106,
+  "dados": {
+   "data": "2026-06-30",
+   "tipoDeAcao": "Escolar",
+   "alunosPresenciais": 106,
+   "local": "UE Clara Ilustrativa 146",
+   "municipio": "Teresina",
+   "gre": "21ª",
+   "disciplinas": "Linguagens",
+   "professor": "Camila Oliveira Gomes",
+   "preenchidoPor": "Isabela Uchoa Almeida",
+   "diaria": 0
+  }
+ },
+ {
+  "tipo": "esquenta-enem",
+  "data": "2026-03-08",
+  "gre": "12ª",
+  "municipio": "Capitão Gervásio Oliveira",
+  "alunosPresenciais": 119,
+  "dados": {
+   "data": "2026-03-08",
+   "tipoDeAcao": "Escolar",
+   "alunosPresenciais": 119,
+   "local": "CEEP Padre Exemplar 82",
+   "municipio": "Capitão Gervásio Oliveira",
+   "gre": "12ª",
+   "disciplinas": "Matemática",
+   "professor": "Fábio Ferraz Evangelista",
+   "preenchidoPor": "Bruno Xavier Zanetti",
+   "diaria": 1
+  }
+ }
+]
